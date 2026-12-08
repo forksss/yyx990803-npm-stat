@@ -6,7 +6,7 @@ yyx990803-npm-stat
 
 NPM download statistics for [Evan You](https://www.npmjs.com/~yyx990803)'s opens source projects for the past year. Updated Daily.
 
-Update date: <!--GAMFC-->2026-12-01 13:57:22<!--GAMFC-END-->
+Update date: <!--GAMFC-->2026-12-08 09:36:04<!--GAMFC-END-->
 
 ## Recommendation
 
